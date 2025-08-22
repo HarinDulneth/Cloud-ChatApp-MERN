@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+    --primary-color: #1B1C1D;   /* Blue */
+    --primary2-color: #282A2C; /* Amber */
+  }
